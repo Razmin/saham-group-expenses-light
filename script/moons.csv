@@ -2,7 +2,7 @@
 # Orbits: NASA/JPL Solar System Dynamics, Planetary Satellite Mean Elements (ssd.jpl.nasa.gov/sats/elem/sep.html).
 # Radii: Planetary Satellite Physical Parameters (ssd.jpl.nasa.gov/sats/phys_par/sep.html).
 # Names, years and discoverers: Planetary Satellite Discovery Circumstances (ssd.jpl.nasa.gov/sats/discovery.html).
-# Retrieved: 2026-12-04. Orbital values are copied as JPL prints them, in the frame named in the frame column.
+# Retrieved: 2026-12-05. Orbital values are copied as JPL prints them, in the frame named in the frame column.
 # Pole columns: the ICRF direction (RA, Dec) of the plane the orbit is measured from. Node is measured from where that plane crosses the ICRF equator.
 # Mean elements fit a precessing ellipse. JPL says they are not for ephemeris use: they show the shape and tilt of an orbit, not exactly where a moon is tonight.
 # group: regular = inside the planet's regular-moon limit; irregular = outside it; captured = Triton; unknown = no orbit yet. tier: major = the round moons. Empty orbit fields: no orbit published yet (orbit_ok 0).
