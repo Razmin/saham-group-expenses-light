@@ -1,0 +1,465 @@
+# Moons of Earth, Mars, Jupiter, Saturn, Uranus and Neptune.
+# Orbits: NASA/JPL Solar System Dynamics, Planetary Satellite Mean Elements (ssd.jpl.nasa.gov/sats/elem/sep.html).
+# Radii: Planetary Satellite Physical Parameters (ssd.jpl.nasa.gov/sats/phys_par/sep.html).
+# Names, years and discoverers: Planetary Satellite Discovery Circumstances (ssd.jpl.nasa.gov/sats/discovery.html).
+# Retrieved: 2026-12-04. Orbital values are copied as JPL prints them, in the frame named in the frame column.
+# Pole columns: the ICRF direction (RA, Dec) of the plane the orbit is measured from. Node is measured from where that plane crosses the ICRF equator.
+# Mean elements fit a precessing ellipse. JPL says they are not for ephemeris use: they show the shape and tilt of an orbit, not exactly where a moon is tonight.
+# group: regular = inside the planet's regular-moon limit; irregular = outside it; captured = Triton; unknown = no orbit yet. tier: major = the round moons. Empty orbit fields: no orbit published yet (orbit_ok 0).
+planet_number,planet,name,designation,jpl_id,group,tier,discovery_year,discoverer,frame,epoch_jd,pole_ra_deg,pole_dec_deg,a_km,e,omega_deg,mean_anomaly_deg,inclination_deg,node_deg,period_days,radius_km,ephemeris,orbit_ok
+3,Earth,Moon,,301,regular,major,,Known since antiquity,ecliptic,2451545.00,270,66.5607,384400,0.0554,318.15,135.27,5.16,125.08,27.322,1737.4,DE405/LE405,1
+4,Mars,Phobos,,401,regular,major,1877,A. Hall,laplace,2451545.00,317.7,52.9,9375,0.015,216.3,189.7,1.1,169.2,0.3187,11.08,MAR099,1
+4,Mars,Deimos,,402,regular,major,1877,A. Hall,laplace,2451545.00,316.6,53.5,23457,0.000,0.0,205.0,1.8,54.3,1.2625,6.2,MAR099,1
+5,Jupiter,Metis,S/1979 J3,516,regular,minor,1979,Voyager Science Team,laplace,2451545.00,268.1,64.5,128000,0.000,0.0,166.0,0.0,0.0,0.294779,21.50,JUP365,1
+5,Jupiter,Adrastea,S/1979 J1,515,regular,minor,1979,Voyager Science Team,laplace,2451545.00,268.1,64.5,129000,0.000,0.0,214.5,0.0,0.0,0.298260,8.20,JUP365,1
+5,Jupiter,Amalthea,,505,regular,minor,1892,E.E. Barnard,laplace,2451545.00,268.1,64.5,181400,0.003,180.1,310.6,0.4,282.9,0.499918,83.50,JUP365,1
+5,Jupiter,Thebe,S/1979 J2,514,regular,minor,1979,Voyager Science Team,laplace,2451545.00,268.1,64.5,221900,0.018,26.6,182.1,1.1,340.4,0.676105,49.30,JUP365,1
+5,Jupiter,Io,,501,regular,major,1610,Galileo,laplace,2451545.00,268.1,64.5,421800,0.004,49.1,330.9,0.0,0.0,1.762732,1821.49,JUP365,1
+5,Jupiter,Europa,,502,regular,major,1610,Galileo,laplace,2451545.00,268.1,64.5,671100,0.009,45.0,345.4,0.5,184.0,3.525463,1560.80,JUP365,1
+5,Jupiter,Ganymede,,503,regular,major,1610,Galileo,laplace,2451545.00,268.2,64.6,1070400,0.001,198.3,324.8,0.2,58.5,7.155588,2631.20,JUP365,1
+5,Jupiter,Callisto,,504,regular,major,1610,Galileo,laplace,2451545.00,268.7,64.8,1882700,0.007,43.8,87.4,0.3,309.1,16.690440,2410.30,JUP365,1
+5,Jupiter,Themisto,S/1975 J1,518,irregular,minor,2000,C.T. Kowal et al.,ecliptic,2451545.00,270,66.5607,7397000,0.257,236.3,289.1,44.3,202.7,129.9681,,JUP347,1
+5,Jupiter,S/2011 J4,S/2011 J4,55527,irregular,minor,2011,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,11104600,0.128,46.2,314.6,28.5,342.4,239.0521,,JUP348,1
+5,Jupiter,Leda,,513,irregular,minor,1974,C.T. Kowal,ecliptic,2451545.00,270,66.5607,11145200,0.162,271.3,232.6,28.2,216.9,240.3264,,JUP347,1
+5,Jupiter,Ersa,S/2018 J1,571,irregular,minor,2018,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,11399400,0.117,300.7,270.8,29.0,113.7,248.6153,,JUP347,1
+5,Jupiter,S/2018 J2,S/2018 J2,55510,irregular,minor,2018,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,11419700,0.152,288.6,115.5,28.3,91.8,249.2750,,JUP347,1
+5,Jupiter,Himalia,,506,irregular,minor,1904,C.D. Perrine,ecliptic,2451545.00,270,66.5607,11439000,0.160,321.1,78.3,28.4,64.2,249.9090,85.00,JUP347,1
+5,Jupiter,Pandia,S/2017 J4,565,irregular,minor,2017,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,11479600,0.178,188.7,158.5,28.9,249.8,251.2319,,JUP347,1
+5,Jupiter,Lysithea,,510,irregular,minor,1938,S.B. Nicholson,ecliptic,2451545.00,270,66.5607,11699100,0.117,48.3,328.5,27.7,9.2,258.5035,,JUP347,1
+5,Jupiter,Elara,,507,irregular,minor,1905,C.D. Perrine,ecliptic,2451545.00,270,66.5607,11710700,0.212,129.9,346.9,27.8,112.8,258.8861,,JUP347,1
+5,Jupiter,S/2011 J3,S/2011 J3,55509,irregular,minor,2011,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,11716800,0.192,134.7,359.4,27.6,123.3,259.0875,,JUP347,1
+5,Jupiter,S/2017 J17,S/2017 J17,55541,irregular,minor,2017,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,11776100,0.164,95.0,244.5,29.0,322.4,261.0660,,JUP349,1
+5,Jupiter,Dia,S/2000 J11,553,irregular,minor,2000,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,12257900,0.232,164.1,320.9,29.1,293.9,277.2472,,JUP347,1
+5,Jupiter,S/2018 J4,S/2018 J4,55520,irregular,minor,2018,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,16328500,0.177,285.0,138.3,50.2,52.1,426.2646,,JUP347,1
+5,Jupiter,Carpo,S/2003 J20,546,irregular,minor,2003,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,17039500,0.415,90.5,336.6,53.3,52.1,454.4000,,JUP347,1
+5,Jupiter,Valetudo,S/2016 J2,562,irregular,minor,2016,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,18690100,0.217,316.3,90.5,34.5,291.2,522.0743,,JUP347,1
+5,Jupiter,Euporie,S/2001 J10,534,irregular,minor,2001,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,19261900,0.148,109.5,56.4,145.5,63.4,546.1778,,JUP347,1
+5,Jupiter,S/2003 J18,S/2003 J18,555,irregular,minor,2003,B. Gladman,ecliptic,2451545.00,270,66.5607,20332800,0.102,86.2,252.5,145.7,166.8,592.3333,,JUP347,1
+5,Jupiter,Eupheme,S/2003 J3,560,irregular,minor,2003,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,20763400,0.234,73.6,339.8,147.9,227.5,611.3160,,JUP347,1
+5,Jupiter,S/2021 J3,S/2021 J3,55514,irregular,minor,2021,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,20776600,0.239,218.6,167.9,147.9,141.7,611.8736,,JUP347,1
+5,Jupiter,S/2010 J2,S/2010 J2,552,irregular,minor,2010,C. Veillet,ecliptic,2451545.00,270,66.5607,20786900,0.244,28.8,292.5,148.0,357.3,612.3507,,JUP347,1
+5,Jupiter,S/2016 J1,S/2016 J1,554,irregular,minor,2016,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,20796700,0.245,298.5,215.3,145.1,247.7,612.7812,,JUP347,1
+5,Jupiter,Mneme,S/2003 J21,540,irregular,minor,2003,B. Gladman et al.,ecliptic,2451545.00,270,66.5607,20815800,0.240,50.1,236.1,147.8,0.9,613.6104,,JUP347,1
+5,Jupiter,Euanthe,S/2001 J7,533,irregular,minor,2001,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,20822900,0.243,312.4,353.5,148.1,265.2,613.9278,,JUP347,1
+5,Jupiter,S/2003 J16,S/2003 J16,55506,irregular,minor,2003,B. Gladman,ecliptic,2451545.00,270,66.5607,20877500,0.238,55.6,298.2,147.8,5.3,616.3444,,JUP347,1
+5,Jupiter,Harpalyke,S/2000 J5,522,irregular,minor,2000,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,20887500,0.239,104.3,255.4,147.8,35.6,616.7833,,JUP347,1
+5,Jupiter,Orthosie,S/2001 J9,535,irregular,minor,2001,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,20897800,0.294,244.7,161.1,144.2,212.4,617.2347,,JUP347,1
+5,Jupiter,Helike,S/2003 J6,545,irregular,minor,2003,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,20911400,0.155,305.1,45.8,154.4,94.6,617.8625,,JUP347,1
+5,Jupiter,S/2021 J2,S/2021 J2,55513,irregular,minor,2021,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,20926600,0.242,25.9,110.8,148.1,269.5,618.5028,,JUP347,1
+5,Jupiter,Praxidike,S/2000 J7,527,irregular,minor,2000,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,20931100,0.245,182.5,128.0,148.2,281.3,618.7229,,JUP347,1
+5,Jupiter,S/2017 J3,S/2017 J3,564,irregular,minor,2017,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,20936500,0.238,105.7,235.4,147.9,27.9,618.9653,,JUP347,1
+5,Jupiter,S/2021 J1,S/2021 J1,55512,irregular,minor,2021,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,20954700,0.228,20.6,129.1,150.5,241.1,619.7687,,JUP347,1
+5,Jupiter,S/2003 J12,S/2003 J12,55505,irregular,minor,2003,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,20959300,0.235,66.1,160.7,150.0,54.1,619.9611,,JUP347,1
+5,Jupiter,S/2017 J7,S/2017 J7,568,irregular,minor,2017,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,20960400,0.235,288.7,353.0,147.4,264.9,620.0167,,JUP347,1
+5,Jupiter,Thelxinoe,S/2003 J22,542,irregular,minor,2003,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,20972300,0.229,307.0,275.1,150.7,174.9,620.5458,,JUP347,1
+5,Jupiter,Thyone,S/2001 J2,529,irregular,minor,2001,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,20972700,0.235,105.1,242.5,147.6,240.8,620.5875,,JUP347,1
+5,Jupiter,S/2021 J8,S/2021 J8,55544,irregular,minor,2021,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,20978900,0.243,34.6,85.0,147.1,132.0,620.8486,,JUP349,1
+5,Jupiter,S/2003 J2,S/2003 J2,55501,irregular,minor,2003,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,20992900,0.225,170.6,42.3,150.1,348.4,621.4715,,JUP347,1
+5,Jupiter,S/2022 J3,S/2022 J3,55523,irregular,minor,2022,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,21015100,0.248,351.6,271.7,148.1,233.1,622.4361,,JUP347,1
+5,Jupiter,Ananke,,512,irregular,minor,1951,S.B. Nicholson,ecliptic,2451545.00,270,66.5607,21029500,0.238,78.8,271.7,147.6,13.7,623.1097,,JUP347,1
+5,Jupiter,Iocaste,S/2000 J3,524,irregular,minor,2000,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,21062300,0.223,91.4,182.0,148.7,268.9,624.5479,,JUP347,1
+5,Jupiter,S/2017 J10,S/2017 J10,55525,irregular,minor,2017,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,21075800,0.209,195.3,157.7,145.1,329.6,625.1493,,JUP347,1
+5,Jupiter,Hermippe,S/2001 J3,530,irregular,minor,2001,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,21103600,0.220,277.2,158.6,150.2,330.3,626.3799,,JUP347,1
+5,Jupiter,S/2010 J6,S/2010 J6,55534,irregular,minor,2010,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,21489800,0.297,73.2,87.8,149.9,279.1,643.6715,,JUP349,1
+5,Jupiter,S/2017 J9,S/2017 J9,570,irregular,minor,2017,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,21764200,0.197,276.4,243.3,155.4,245.3,656.0479,,JUP347,1
+5,Jupiter,Philophrosyne,S/2003 J15,558,irregular,minor,2003,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,22600200,0.221,0.9,88.9,146.1,234.3,694.2042,,JUP347,1
+5,Jupiter,S/2016 J3,S/2016 J3,55518,irregular,minor,2016,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,22719300,0.251,94.7,59.1,164.6,36.8,699.7583,,JUP347,1
+5,Jupiter,S/2022 J1,S/2022 J1,55521,irregular,minor,2022,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,22744700,0.257,232.4,42.2,164.5,310.9,700.9333,,JUP347,1
+5,Jupiter,S/2010 J4,S/2010 J4,55532,irregular,minor,2010,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,22793400,0.278,161.9,80.4,164.6,147.5,703.1938,,JUP349,1
+5,Jupiter,S/2017 J8,S/2017 J8,569,irregular,minor,2017,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,22819600,0.259,330.5,349.4,164.8,97.3,704.4181,,JUP347,1
+5,Jupiter,Pasithee,S/2001 J6,538,irregular,minor,2001,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,22840800,0.274,207.9,237.8,164.5,318.0,705.4090,,JUP347,1
+5,Jupiter,S/2017 J13,S/2017 J13,55537,irregular,minor,2017,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,22842700,0.277,338.2,26.8,164.5,115.9,705.4972,,JUP349,1
+5,Jupiter,S/2021 J6,S/2021 J6,55517,irregular,minor,2021,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,22870400,0.271,146.2,208.5,164.9,87.2,706.7653,,JUP347,1
+5,Jupiter,S/2003 J24,S/2003 J24,55508,irregular,minor,2003,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,22882400,0.263,84.1,121.6,164.6,208.7,707.3347,,JUP347,1
+5,Jupiter,Eurydome,S/2001 J4,532,irregular,minor,2001,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,22894500,0.287,223.4,281.8,148.9,297.7,707.8569,,JUP347,1
+5,Jupiter,S/2011 J2,S/2011 J2,556,irregular,minor,2011,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,22903400,0.358,262.9,297.6,151.7,24.9,708.2931,,JUP347,1
+5,Jupiter,S/2003 J4,S/2003 J4,55502,irregular,minor,2003,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,22922300,0.327,208.8,216.5,148.3,175.4,709.1229,,JUP347,1
+5,Jupiter,S/2017 J18,S/2017 J18,55542,irregular,minor,2017,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,22923800,0.254,238.8,40.6,164.9,39.9,709.2396,,JUP349,1
+5,Jupiter,Chaldene,S/2000 J10,521,irregular,minor,2000,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,22926300,0.261,231.6,275.3,164.7,134.5,709.3625,,JUP347,1
+5,Jupiter,S/2017 J2,S/2017 J2,563,irregular,minor,2017,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,22949600,0.270,153.0,278.2,164.5,359.4,710.4208,,JUP347,1
+5,Jupiter,Isonoe,S/2000 J6,526,irregular,minor,2000,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,22976300,0.249,131.0,116.3,164.9,134.1,711.6604,,JUP347,1
+5,Jupiter,S/2017 J11,S/2017 J11,55526,irregular,minor,2017,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,22991300,0.268,25.5,236.9,164.8,134.9,712.3826,,JUP347,1
+5,Jupiter,S/2017 J16,S/2017 J16,55540,irregular,minor,2017,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,23007800,0.268,178.6,148.8,164.7,4.7,713.1292,,JUP349,1
+5,Jupiter,Kallichore,S/2003 J11,544,irregular,minor,2003,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,23017100,0.253,352.6,66.8,164.7,23.9,713.5931,,JUP347,1
+5,Jupiter,S/2021 J4,S/2021 J4,55515,irregular,minor,2021,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,23019700,0.265,140.5,218.9,164.6,129.9,713.7056,,JUP347,1
+5,Jupiter,Erinome,S/2000 J4,525,irregular,minor,2000,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,23027200,0.272,359.9,273.1,164.3,311.2,714.0542,,JUP347,1
+5,Jupiter,Kale,S/2001 J8,537,irregular,minor,2001,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,23047800,0.262,69.2,175.9,164.6,56.7,715.0160,,JUP347,1
+5,Jupiter,Eirene,S/2003 J5,557,irregular,minor,2003,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,23051300,0.263,86.4,336.7,164.7,180.0,715.1910,,JUP347,1
+5,Jupiter,Aitne,S/2001 J11,531,irregular,minor,2001,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,23059400,0.273,72.2,120.6,164.5,358.4,715.5396,,JUP347,1
+5,Jupiter,Eukelade,S/2003 J1,547,irregular,minor,2003,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,23062400,0.274,290.1,234.2,164.7,200.4,715.6868,,JUP347,1
+5,Jupiter,S/2022 J2,S/2022 J2,55522,irregular,minor,2022,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,23073400,0.263,357.0,98.9,164.7,47.7,716.2104,,JUP347,1
+5,Jupiter,Arche,S/2002 J1,543,irregular,minor,2002,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,23093200,0.263,172.5,34.0,164.5,333.3,717.1056,,JUP347,1
+5,Jupiter,Taygete,S/2000 J9,520,irregular,minor,2000,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,23103400,0.257,207.7,116.5,164.7,300.8,717.5917,,JUP347,1
+5,Jupiter,S/2016 J4,S/2016 J4,55519,irregular,minor,2016,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,23113900,0.294,249.4,217.5,147.1,203.2,718.0382,,JUP347,1
+5,Jupiter,S/2011 J1,S/2011 J1,572,irregular,minor,2011,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,23120800,0.269,50.4,225.4,164.7,253.5,718.4153,,JUP347,1
+5,Jupiter,Carme,,511,irregular,minor,1938,S.B. Nicholson,ecliptic,2451545.00,270,66.5607,23139200,0.261,6.5,259.5,164.6,115.5,719.2806,,JUP347,1
+5,Jupiter,Herse,S/2003 J17,550,irregular,minor,2003,B. Gladman et al.,ecliptic,2451545.00,270,66.5607,23146700,0.258,344.1,123.1,164.4,299.5,719.6264,,JUP347,1
+5,Jupiter,S/2003 J19,S/2003 J19,561,irregular,minor,2003,B. Gladman,ecliptic,2451545.00,270,66.5607,23153100,0.264,186.8,196.9,164.6,21.9,719.9222,,JUP347,1
+5,Jupiter,S/2017 J15,S/2017 J15,55539,irregular,minor,2017,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,23170300,0.232,58.1,324.6,149.2,304.1,720.6535,,JUP349,1
+5,Jupiter,S/2010 J1,S/2010 J1,551,irregular,minor,2010,R. Jacobson et al.,ecliptic,2451545.00,270,66.5607,23185600,0.256,175.6,183.4,164.5,284.7,721.4257,,JUP347,1
+5,Jupiter,S/2003 J9,S/2003 J9,55503,irregular,minor,2003,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,23195100,0.268,288.4,359.8,164.7,46.3,721.8792,,JUP347,1
+5,Jupiter,S/2017 J5,S/2017 J5,566,irregular,minor,2017,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,23202000,0.261,292.5,69.3,164.7,42.3,722.1972,,JUP347,1
+5,Jupiter,S/2011 J6,S/2011 J6,55535,irregular,minor,2011,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,23238700,0.261,211.5,54.2,164.9,310.6,723.9340,,JUP349,1
+5,Jupiter,S/2017 J6,S/2017 J6,567,irregular,minor,2017,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,23251200,0.333,15.5,146.0,149.6,312.8,724.4688,,JUP347,1
+5,Jupiter,S/2018 J5,S/2018 J5,55528,irregular,minor,2018,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,23269900,0.261,292.4,82.9,164.9,189.4,725.3785,,JUP348,1
+5,Jupiter,S/2017 J12,S/2017 J12,55536,irregular,minor,2017,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,23270500,0.257,330.7,273.2,164.8,236.7,725.3986,,JUP349,1
+5,Jupiter,Kalyke,S/2000 J2,523,irregular,minor,2000,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,23298000,0.261,240.5,224.9,164.7,37.7,726.7007,,JUP347,1
+5,Jupiter,S/2021 J7,S/2021 J7,55543,irregular,minor,2021,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,23305900,0.253,13.3,293.4,149.4,286.5,727.0104,,JUP349,1
+5,Jupiter,Hegemone,S/2003 J8,539,irregular,minor,2003,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,23342600,0.357,192.2,241.1,152.5,311.5,728.7743,,JUP347,1
+5,Jupiter,S/2003 J10,S/2003 J10,55504,irregular,minor,2003,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,23384400,0.257,187.6,272.8,164.6,155.7,730.7375,,JUP347,1
+5,Jupiter,S/2018 J3,S/2018 J3,55511,irregular,minor,2018,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,23400200,0.268,177.5,279.0,164.9,135.7,731.4875,,JUP347,1
+5,Jupiter,S/2017 J14,S/2017 J14,55538,irregular,minor,2017,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,23412500,0.436,150.2,100.3,142.7,294.2,732.0424,,JUP349,1
+5,Jupiter,S/2021 J5,S/2021 J5,55516,irregular,minor,2021,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,23414600,0.272,273.4,236.5,164.9,154.4,732.1528,,JUP347,1
+5,Jupiter,S/2024 J1,S/2024 J1,55529,irregular,minor,2024,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,23462100,0.273,108.8,147.7,164.7,272.4,734.3764,,JUP348,1
+5,Jupiter,Pasiphae,,508,irregular,minor,1908,P.J. Melotte,ecliptic,2451545.00,270,66.5607,23463200,0.412,172.8,279.3,148.3,315.7,734.4215,,JUP347,1
+5,Jupiter,S/2011 J5,S/2011 J5,55530,irregular,minor,2011,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,23527800,0.251,90.5,66.6,164.6,43.7,737.4646,,JUP348,1
+5,Jupiter,Sponde,S/2001 J5,536,irregular,minor,2001,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,23538700,0.323,56.6,177.4,149.4,109.3,737.9542,,JUP347,1
+5,Jupiter,S/2010 J5,S/2010 J5,55533,irregular,minor,2010,E. J. Ashton et al.,ecliptic,2451545.00,270,66.5607,23581000,0.257,270.4,233.7,164.6,309.5,739.9875,,JUP349,1
+5,Jupiter,Megaclite,S/2000 J8,519,irregular,minor,2000,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,23640100,0.421,309.9,116.1,149.9,292.2,742.7715,,JUP347,1
+5,Jupiter,Cyllene,S/2003 J13,548,irregular,minor,2003,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,23650000,0.421,174.6,153.3,146.8,253.6,743.2062,,JUP347,1
+5,Jupiter,Sinope,,509,irregular,minor,1914,S.B. Nicholson,ecliptic,2451545.00,270,66.5607,23679300,0.262,354.3,157.4,157.3,308.0,744.5951,,JUP347,1
+5,Jupiter,S/2017 J1,S/2017 J1,559,irregular,minor,2017,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,23739600,0.321,74.7,250.1,145.6,251.8,747.4382,,JUP347,1
+5,Jupiter,Aoede,S/2003 J7,541,irregular,minor,2003,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,23773100,0.437,43.1,207.6,155.7,156.5,749.0708,,JUP347,1
+5,Jupiter,Autonoe,S/2001 J1,528,irregular,minor,2001,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,23785200,0.326,61.2,134.0,150.7,264.8,749.6097,,JUP347,1
+5,Jupiter,Callirrhoe,S/1999 J1,517,irregular,minor,1999,J.V. Scotti et al.,ecliptic,2451545.00,270,66.5607,23789400,0.290,13.5,117.9,144.9,278.2,749.7910,,JUP347,1
+5,Jupiter,S/2003 J23,S/2003 J23,55507,irregular,minor,2003,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,23824000,0.306,256.6,140.6,144.4,30.9,751.3993,,JUP347,1
+5,Jupiter,S/2010 J3,S/2010 J3,55531,irregular,minor,2010,S.S. Sheppard,ecliptic,2451545.00,270,66.5607,23862900,0.313,30.2,40.1,148.3,312.4,753.2771,,JUP349,1
+5,Jupiter,Kore,S/2003 J14,549,irregular,minor,2003,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,24203300,0.338,135.3,40.6,141.7,324.2,769.4229,,JUP347,1
+6,Saturn,S/2009 S2,S/2009 S2,65304,regular,minor,2009,Cassini Imaging Science Team,equatorial,2454888.53,40.589,83.537,117061,0.000,0.0,293.4,0.0,0.0,0.473026,,SAT480,1
+6,Saturn,Pan,S/1981 S13,618,regular,minor,1990,M.R. Showalter,laplace,2451545.00,40.6,83.5,133600,0.000,0.0,146.6,0.0,0.0,0.575051,14.0,SAT415,1
+6,Saturn,Daphnis,S/2005 S1,635,regular,minor,2005,Cassini Imaging Science Team,laplace,2451545.00,40.6,83.5,136500,0.000,0.0,153.6,0.0,0.0,0.594080,,SAT415,1
+6,Saturn,Atlas,S/1980 S28,615,regular,minor,1980,Voyager Science Team,laplace,2451545.00,40.6,83.5,137700,0.001,82.3,289.1,0.0,0.0,0.604602,15.1,SAT415,1
+6,Saturn,Prometheus,S/1980 S27,616,regular,minor,1980,Voyager Science Team,laplace,2451545.00,40.6,83.5,139400,0.002,341.9,135.4,0.0,0.0,0.615878,43.1,SAT415,1
+6,Saturn,Pandora,S/1980 S26,617,regular,minor,1980,Voyager Science Team,laplace,2451545.00,40.6,83.5,141700,0.004,217.9,123.9,0.0,0.0,0.631369,40.6,SAT415,1
+6,Saturn,Epimetheus,S/1980 S3,611,regular,minor,1980,J. Fountain et al.,laplace,2451545.00,40.6,83.5,151400,0.020,96.3,197.2,0.3,189.8,0.697012,58.2,SAT415,1
+6,Saturn,Janus,S/1980 S1,610,regular,minor,1980,A. Dollfus et al.,laplace,2451545.00,40.6,83.5,151500,0.007,11.1,111.7,0.2,159.9,0.697353,89.2,SAT415,1
+6,Saturn,Aegaeon,S/2008 S1,653,regular,minor,2008,Cassini Imaging Science Team,laplace,2451545.00,40.6,83.5,167500,0.000,0.0,4.4,0.0,0.0,0.808115,,SAT415,1
+6,Saturn,Mimas,,601,regular,major,1789,W. Herschel,laplace,2451545.00,40.6,83.5,186000,0.020,160.4,275.3,1.6,66.2,0.942422,198.20,SAT441,1
+6,Saturn,Methone,S/2004 S1,632,regular,minor,2004,Cassini Imaging Science Team,laplace,2451545.00,40.6,83.5,194700,0.002,315.5,0.0,0.0,0.0,1.009549,,SAT441,1
+6,Saturn,Anthe,S/2007 S4,649,regular,minor,2007,Cassini Imaging Science Team,laplace,2451545.00,40.6,83.5,198100,0.002,293.4,351.4,0.0,0.0,1.038898,,SAT415,1
+6,Saturn,Pallene,S/2004 S2,633,regular,minor,2004,Cassini Imaging Science Team,laplace,2451545.00,40.6,83.5,212300,0.004,194.9,2.0,0.2,304.3,1.156059,,SAT415,1
+6,Saturn,Enceladus,,602,regular,major,1789,W. Herschel,laplace,2451545.00,40.6,83.5,238400,0.005,119.5,57.0,0.0,0.0,1.370218,252.10,SAT441,1
+6,Saturn,Tethys,,603,regular,major,1684,G.D. Cassini,laplace,2451545.00,40.6,83.5,295000,0.001,335.3,0.0,1.1,273.0,1.887802,531.10,SAT441,1
+6,Saturn,Telesto,S/1980 S13,613,regular,minor,1980,B.A. Smith et al.,laplace,2451545.00,40.6,83.5,295000,0.001,66.2,360.0,1.2,242.1,1.887802,,SAT441,1
+6,Saturn,Calypso,S/1980 S25,614,regular,minor,1980,D. Pascu et al.,laplace,2451545.00,40.6,83.5,295000,0.001,221.6,-0.0,1.5,326.6,1.887803,,SAT441,1
+6,Saturn,Helene,S/1980 S6,612,regular,minor,1980,P. Laques and J. Lecacheux,laplace,2451545.00,40.6,83.5,377600,0.007,194.3,-64.5,0.2,260.8,2.736916,18.00,SAT441,1
+6,Saturn,Polydeuces,S/2004 S5,634,regular,minor,2004,Cassini Imaging Science Team,laplace,2451545.00,40.6,83.5,377600,0.019,94.1,359.0,0.2,167.5,2.736916,,SAT441,1
+6,Saturn,Dione,,604,regular,major,1684,G.D. Cassini,laplace,2451545.00,40.6,83.5,377700,0.002,116.0,212.0,0.0,0.0,2.736916,561.40,SAT441,1
+6,Saturn,Rhea,,605,regular,major,1672,G.D. Cassini,laplace,2451545.00,40.6,83.5,527200,0.001,44.3,31.5,0.3,133.7,4.517503,763.50,SAT441,1
+6,Saturn,Titan,,606,regular,major,1655,C. Huygens,laplace,2451545.00,36.4,84,1221900,0.029,78.3,11.7,0.3,78.6,15.945448,2574.76,SAT441,1
+6,Saturn,Hyperion,,607,regular,minor,1848,W.C Bond et al.,laplace,2451545.00,40.2,83.6,1481500,0.105,214.0,122.9,0.6,87.1,21.276658,135.00,SAT441,1
+6,Saturn,Iapetus,,608,regular,major,1671,G.D. Cassini,laplace,2451545.00,288.7,78.9,3561700,0.028,254.5,74.8,7.6,86.5,79.331002,734.30,SAT441,1
+6,Saturn,S/2023 S1,S/2023 S1,65236,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,11205400,0.386,296.8,263.4,48.8,159.6,442.8632,,SAT455,1
+6,Saturn,S/2019 S1,S/2019 S1,65093,irregular,minor,2019,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,11245400,0.383,86.6,36.5,49.5,185.6,445.1701,,SAT457,1
+6,Saturn,S/2004 S54,S/2004 S54,65158,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,11277500,0.373,108.4,69.3,48.1,80.2,447.1410,,SAT455,1
+6,Saturn,S/2023 S56,S/2023 S56,65295,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,11287500,0.358,89.8,341.9,45.4,271.0,447.7458,,SAT459,1
+6,Saturn,S/2004 S55,S/2004 S55,65159,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,11294700,0.260,80.0,59.6,48.9,196.6,448.1618,,SAT455,1
+6,Saturn,S/2020 S11,S/2020 S11,65202,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,11295600,0.372,110.4,95.9,48.2,94.2,448.2111,,SAT455,1
+6,Saturn,S/2019 S22,S/2019 S22,65179,irregular,minor,2019,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,11305100,0.369,100.5,223.0,47.3,21.1,448.7750,,SAT455,1
+6,Saturn,S/2020 S49,S/2020 S49,65297,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,11305900,0.373,98.2,313.4,48.0,121.9,448.8382,,SAT459,1
+6,Saturn,Kiviuq,S/2000 S5,624,irregular,minor,2000,B. Gladman et al.,ecliptic,2451545.00,270,66.5607,11307400,0.275,91.8,183.2,48.0,352.7,448.9076,,SAT456,1
+6,Saturn,S/2023 S2,S/2023 S2,65237,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,11309900,0.339,117.3,257.2,45.7,253.8,449.0535,,SAT455,1
+6,Saturn,S/2019 S23,S/2019 S23,65180,irregular,minor,2019,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,11310200,0.255,81.5,1.0,48.7,356.3,449.0806,,SAT455,1
+6,Saturn,S/2020 S12,S/2020 S12,65203,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,11314500,0.260,81.2,350.8,50.8,70.5,449.3271,,SAT455,1
+6,Saturn,S/2005 S4,S/2005 S4,65129,irregular,minor,2005,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,11324500,0.315,107.1,247.1,48.0,169.4,449.9250,,SAT457,1
+6,Saturn,S/2019 S25,S/2019 S25,65182,irregular,minor,2019,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,11329400,0.271,73.9,358.9,48.1,213.7,450.2181,,SAT455,1
+6,Saturn,S/2020 S1,S/2020 S1,65096,irregular,minor,2020,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,11338600,0.337,73.2,2.1,48.2,161.7,450.7722,,SAT457,1
+6,Saturn,Ijiraq,S/2000 S6,622,irregular,minor,2000,B. Gladman et al.,ecliptic,2451545.00,270,66.5607,11344700,0.293,68.6,83.4,49.2,152.5,451.1201,,SAT456,1
+6,Saturn,S/2020 S48,S/2020 S48,65289,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,11355100,0.373,114.9,21.9,45.9,253.5,451.7528,,SAT459,1
+6,Saturn,S/2019 S24,S/2019 S24,65181,irregular,minor,2019,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,11360500,0.345,74.7,79.3,46.7,205.3,452.0743,,SAT455,1
+6,Saturn,S/2007 S10,S/2007 S10,65177,irregular,minor,2007,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,11364900,0.367,94.2,23.6,45.8,287.1,452.3576,,SAT455,1
+6,Saturn,S/2019 S26,S/2019 S26,65183,irregular,minor,2019,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,11390900,0.365,111.3,164.1,48.1,119.7,453.8882,,SAT455,1
+6,Saturn,S/2020 S13,S/2020 S13,65204,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,11415600,0.373,96.4,230.4,48.0,41.6,455.3875,,SAT455,1
+6,Saturn,S/2023 S50,S/2023 S50,65285,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,11656500,0.263,326.3,79.8,166.1,29.0,469.8201,,SAT455,1
+6,Saturn,S/2023 S6,S/2023 S6,65241,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,11953100,0.336,103.7,133.4,47.4,54.4,487.9090,,SAT455,1
+6,Saturn,S/2023 S7,S/2023 S7,65242,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,12133700,0.284,102.5,102.3,44.7,289.7,499.0097,,SAT455,1
+6,Saturn,S/2023 S38,S/2023 S38,65273,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,12823500,0.909,241.2,244.7,149.2,63.4,546.3146,,SAT455,1
+6,Saturn,Phoebe,,609,irregular,minor,1898,W.H. Pickering,laplace,2451545.00,276,67.5,12929400,0.164,240.3,308.0,175.2,192.7,550.303910,106.50,SAT441,1
+6,Saturn,S/2023 S9,S/2023 S9,65244,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,13167500,0.141,209.8,285.2,172.2,324.8,564.1139,,SAT455,1
+6,Saturn,S/2006 S20,S/2006 S20,65157,irregular,minor,2006,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,13193700,0.206,77.4,153.1,173.1,60.9,565.7889,,SAT457,1
+6,Saturn,S/2004 S56,S/2004 S56,65160,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,13670200,0.339,96.4,165.7,161.6,343.2,596.6938,,SAT455,1
+6,Saturn,S/2023 S8,S/2023 S8,65243,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,14018800,0.122,278.8,149.6,166.9,240.1,619.6910,,SAT455,1
+6,Saturn,S/2023 S62,S/2023 S62,65302,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,14025900,0.467,206.6,241.3,155.6,355.8,620.1486,,SAT459,1
+6,Saturn,S/2023 S11,S/2023 S11,65246,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,14046100,0.300,76.1,334.2,170.9,193.0,621.4931,,SAT455,1
+6,Saturn,S/2006 S9,S/2006 S9,65100,irregular,minor,2006,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,14406700,0.249,341.9,65.2,173.0,36.0,645.5771,,SAT457,1
+6,Saturn,S/2006 S21,S/2006 S21,65168,irregular,minor,2006,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,14976500,0.204,157.4,40.7,169.8,328.3,684.2764,,SAT455,1
+6,Saturn,Paaliaq,S/2000 S2,620,irregular,minor,2000,B. Gladman et al.,ecliptic,2451545.00,270,66.5607,14997700,0.378,237.6,318.2,48.5,353.2,685.7153,,SAT456,1
+6,Saturn,S/2006 S22,S/2006 S22,65169,irregular,minor,2006,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,15109500,0.246,71.7,254.1,172.0,231.1,693.4146,,SAT455,1
+6,Saturn,S/2023 S13,S/2023 S13,65248,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,15193000,0.179,107.5,173.9,168.5,134.2,699.1799,,SAT455,1
+6,Saturn,S/2023 S10,S/2023 S10,65245,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,15500200,0.302,124.7,70.9,163.0,308.1,720.4931,,SAT455,1
+6,Saturn,Skathi,S/2000 S8,627,irregular,minor,2000,B. Gladman et al.,ecliptic,2451545.00,270,66.5607,15575400,0.281,202.3,269.3,151.6,284.1,725.7313,,SAT456,1
+6,Saturn,S/2023 S12,S/2023 S12,65247,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,15805900,0.601,182.5,339.7,168.8,301.0,741.9167,,SAT455,1
+6,Saturn,S/2007 S5,S/2007 S5,65101,irregular,minor,2007,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,15835600,0.104,44.4,23.2,158.4,128.9,744.0056,,SAT457,1
+6,Saturn,S/2007 S7,S/2007 S7,65130,irregular,minor,2007,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,15931600,0.217,149.6,63.4,169.3,3.8,750.7958,,SAT457,1
+6,Saturn,S/2007 S2,S/2007 S2,65091,irregular,minor,2007,S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,15939100,0.232,46.4,10.0,174.0,107.3,751.3306,,SAT457,1
+6,Saturn,S/2004 S37,S/2004 S37,65082,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,15956300,0.448,72.4,187.6,158.2,135.3,752.5465,,SAT457,1
+6,Saturn,S/2004 S47,S/2004 S47,65123,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,16050700,0.291,295.4,25.2,160.9,294.8,759.2201,,SAT457,1
+6,Saturn,S/2004 S40,S/2004 S40,65098,irregular,minor,2004,D.C. Jewitt et al.,ecliptic,2451545.00,270,66.5607,16075600,0.297,127.5,291.4,169.2,37.9,760.9993,,SAT457,1
+6,Saturn,S/2020 S14,S/2020 S14,65205,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,16186200,0.313,54.7,209.3,161.7,355.4,768.8625,,SAT455,1
+6,Saturn,S/2019 S27,S/2019 S27,65184,irregular,minor,2019,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,16267000,0.420,97.2,152.1,162.1,115.1,774.6333,,SAT455,1
+6,Saturn,Albiorix,S/2000 S11,626,irregular,minor,2000,M. Holman,ecliptic,2451545.00,270,66.5607,16329200,0.482,62.8,155.0,36.8,111.1,779.0701,,SAT456,1
+6,Saturn,S/2019 S2,S/2019 S2,65094,irregular,minor,2019,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,16560300,0.279,103.2,185.1,173.3,95.3,795.6722,,SAT457,1
+6,Saturn,S/2020 S15,S/2020 S15,65206,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,16729200,0.462,275.8,141.7,37.1,338.2,807.8243,,SAT455,1
+6,Saturn,S/2023 S14,S/2023 S14,65249,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,16853000,0.497,351.4,62.7,171.6,291.7,816.8618,,SAT455,1
+6,Saturn,S/2023 S55,S/2023 S55,65294,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,16875100,0.491,60.8,68.8,35.9,191.1,818.5125,,SAT459,1
+6,Saturn,S/2020 S16,S/2020 S16,65207,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,16963400,0.405,73.1,185.2,167.3,268.6,824.9229,,SAT455,1
+6,Saturn,S/2023 S16,S/2023 S16,65251,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,17005300,0.270,116.9,80.0,162.6,270.6,827.9111,,SAT455,1
+6,Saturn,Bebhionn,S/2004 S11,637,irregular,minor,2004,S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,17027300,0.459,5.1,128.4,38.6,197.7,829.6437,,SAT456,1
+6,Saturn,S/2007 S8,S/2007 S8,65131,irregular,minor,2007,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,17048900,0.490,258.7,6.3,36.2,202.2,831.2111,,SAT457,1
+6,Saturn,S/2004 S29,S/2004 S29,660,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,17063900,0.485,309.5,244.1,38.6,157.9,832.2736,,SAT456,1
+6,Saturn,S/2019 S3,S/2019 S3,65095,irregular,minor,2019,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,17077400,0.248,129.2,150.3,166.9,243.9,833.1917,,SAT457,1
+6,Saturn,S/2020 S17,S/2020 S17,65208,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,17094200,0.378,287.2,359.0,148.9,210.9,834.4472,,SAT455,1
+6,Saturn,S/2023 S53,S/2023 S53,65292,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,17181100,0.103,55.0,179.0,171.2,314.6,840.8181,,SAT459,1
+6,Saturn,S/2023 S58,S/2023 S58,65298,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,17206000,0.093,70.6,175.6,169.6,119.3,842.6812,,SAT459,1
+6,Saturn,S/2023 S20,S/2023 S20,65255,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,17261000,0.442,322.1,200.6,136.5,112.7,846.7653,,SAT455,1
+6,Saturn,S/2019 S29,S/2019 S29,65186,irregular,minor,2019,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,17353900,0.441,332.7,133.8,37.7,306.9,853.6229,,SAT455,1
+6,Saturn,S/2023 S18,S/2023 S18,65253,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,17381700,0.448,280.0,169.7,36.7,78.1,855.6535,,SAT455,1
+6,Saturn,S/2023 S17,S/2023 S17,65252,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,17385300,0.498,246.7,128.1,35.9,240.7,855.9354,,SAT455,1
+6,Saturn,S/2020 S7,S/2020 S7,65132,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,17394000,0.500,298.8,215.8,161.4,175.7,856.5340,,SAT457,1
+6,Saturn,S/2007 S11,S/2007 S11,65178,irregular,minor,2007,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,17434400,0.499,348.9,233.9,35.5,53.9,859.5264,,SAT455,1
+6,Saturn,S/2023 S54,S/2023 S54,65293,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,17485100,0.480,60.4,48.2,37.8,120.8,863.3486,,SAT459,1
+6,Saturn,S/2023 S60,S/2023 S60,65300,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,17493700,0.206,258.1,93.9,170.7,81.3,863.9632,,SAT459,1
+6,Saturn,S/2019 S28,S/2019 S28,65185,irregular,minor,2019,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,17496000,0.199,95.6,307.9,158.4,268.3,864.0938,,SAT455,1
+6,Saturn,S/2004 S31,S/2004 S31,65067,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,17497100,0.159,253.9,261.8,48.0,82.5,863.9229,,SAT457,1
+6,Saturn,Erriapus,S/2000 S10,628,irregular,minor,2000,B. Gladman et al.,ecliptic,2451545.00,270,66.5607,17506900,0.475,279.8,14.3,37.1,146.2,864.9236,,SAT456,1
+6,Saturn,S/2023 S19,S/2023 S19,65254,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,17590300,0.092,205.4,325.5,48.2,50.1,870.9229,,SAT455,1
+6,Saturn,Skoll,S/2006 S8,647,irregular,minor,2006,S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,17623400,0.463,186.1,181.2,159.4,294.0,873.5736,,SAT456,1
+6,Saturn,S/2023 S3,S/2023 S3,65238,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,17646400,0.178,264.0,272.6,46.9,93.7,875.0007,,SAT455,1
+6,Saturn,S/2019 S30,S/2019 S30,65187,irregular,minor,2019,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,17709900,0.107,5.3,187.8,168.3,356.8,879.9708,,SAT455,1
+6,Saturn,S/2020 S19,S/2020 S19,65210,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,17726700,0.159,65.5,80.4,48.1,56.1,881.0431,,SAT455,1
+6,Saturn,S/2019 S31,S/2019 S31,65188,irregular,minor,2019,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,17739100,0.488,37.8,35.2,39.8,173.7,882.2410,,SAT455,1
+6,Saturn,Tarqeq,S/2007 S1,652,irregular,minor,2007,S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,17751000,0.144,72.2,292.8,48.7,93.3,882.8514,,SAT456,1
+6,Saturn,S/2023 S21,S/2023 S21,65256,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,17755400,0.077,341.9,38.7,157.3,124.2,883.3083,,SAT455,1
+6,Saturn,S/2023 S4,S/2023 S4,65239,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,17764600,0.276,9.5,123.9,170.0,264.4,884.1111,,SAT455,1
+6,Saturn,S/2020 S18,S/2020 S18,65209,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,17777900,0.180,165.9,218.7,168.9,204.0,885.1153,,SAT455,1
+6,Saturn,S/2019 S14,S/2019 S14,65133,irregular,minor,2019,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,17852800,0.172,303.2,240.9,46.2,149.6,890.5868,,SAT457,1
+6,Saturn,S/2020 S2,S/2020 S2,65097,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,17869000,0.152,130.7,19.2,170.7,96.2,891.8576,,SAT457,1
+6,Saturn,Siarnaq,S/2000 S3,629,irregular,minor,2000,B. Gladman et al.,ecliptic,2451545.00,270,66.5607,17881100,0.308,68.4,62.7,47.8,64.0,892.6799,,SAT456,1
+6,Saturn,S/2019 S4,S/2019 S4,65103,irregular,minor,2019,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,17951900,0.408,247.0,217.8,170.1,301.4,898.0889,,SAT457,1
+6,Saturn,S/2019 S32,S/2019 S32,65189,irregular,minor,2019,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,17960500,0.276,281.4,20.1,46.2,218.1,898.7083,,SAT455,1
+6,Saturn,S/2020 S20,S/2020 S20,65211,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,17997300,0.133,230.5,330.0,169.8,92.9,901.5250,,SAT455,1
+6,Saturn,S/2020 S3,S/2020 S3,65102,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,18056800,0.142,317.6,135.8,46.0,216.8,905.8410,,SAT457,1
+6,Saturn,S/2023 S61,S/2023 S61,65301,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,18067700,0.557,37.7,75.3,158.0,303.7,906.8486,,SAT459,1
+6,Saturn,S/2004 S41,S/2004 S41,65104,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,18095400,0.301,232.6,343.6,165.7,43.6,908.8924,,SAT457,1
+6,Saturn,S/2005 S6,S/2005 S6,65166,irregular,minor,2005,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,18107300,0.084,77.4,163.4,47.7,166.5,909.5785,,SAT455,1
+6,Saturn,S/2004 S57,S/2004 S57,65161,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,18150500,0.263,60.9,202.7,167.9,39.1,913.0736,,SAT455,1
+6,Saturn,S/2019 S6,S/2019 S6,65116,irregular,minor,2019,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,18205600,0.120,286.9,185.7,46.4,154.2,917.1056,,SAT457,1
+6,Saturn,S/2006 S24,S/2006 S24,65171,irregular,minor,2006,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,18210700,0.352,39.8,10.3,165.9,204.8,917.5590,,SAT455,1
+6,Saturn,Tarvos,S/2000 S4,621,irregular,minor,2000,B. Gladman et al.,ecliptic,2451545.00,270,66.5607,18216600,0.522,282.9,64.5,37.8,95.7,917.9840,,SAT456,1
+6,Saturn,S/2020 S4,S/2020 S4,65105,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,18236400,0.496,157.7,178.7,40.1,67.8,919.5174,,SAT457,1
+6,Saturn,S/2023 S30,S/2023 S30,65265,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,18238300,0.493,191.3,2.7,142.4,250.0,919.7139,,SAT455,1
+6,Saturn,S/2004 S42,S/2004 S42,65108,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,18240700,0.158,107.2,325.2,165.7,3.9,919.8847,,SAT457,1
+6,Saturn,S/2023 S15,S/2023 S15,65250,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,18241300,0.549,123.2,159.7,161.9,276.6,919.9347,,SAT455,1
+6,Saturn,S/2004 S58,S/2004 S58,65162,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,18254500,0.249,120.0,180.1,45.7,284.5,920.8035,,SAT455,1
+6,Saturn,S/2006 S23,S/2006 S23,65170,irregular,minor,2006,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,18269700,0.190,72.5,309.9,43.8,257.1,921.8632,,SAT455,1
+6,Saturn,Hyrrokkin,S/2004 S19,644,irregular,minor,2004,S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,18340900,0.336,264.8,214.8,149.9,40.2,927.4569,,SAT456,1
+6,Saturn,S/2023 S24,S/2023 S24,65259,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,18351800,0.374,319.7,54.4,169.7,1.4,928.2451,,SAT455,1
+6,Saturn,Greip,S/2006 S4,651,irregular,minor,2006,S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,18380000,0.317,146.2,355.9,174.2,335.8,930.4389,,SAT456,1
+6,Saturn,S/2020 S5,S/2020 S5,65106,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,18391000,0.220,285.7,232.0,48.2,214.9,931.1889,,SAT457,1
+6,Saturn,S/2019 S34,S/2019 S34,65191,irregular,minor,2019,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,18446800,0.536,226.7,78.5,37.6,169.4,935.4472,,SAT455,1
+6,Saturn,S/2004 S13,S/2004 S13,65087,irregular,minor,2005,D. Jewitt et al.,ecliptic,2451545.00,270,66.5607,18453700,0.265,355.4,51.9,169.0,217.8,936.0889,,SAT457,1
+6,Saturn,S/2023 S63,S/2023 S63,65303,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,18482600,0.266,299.9,225.6,165.0,101.8,938.2549,,SAT459,1
+6,Saturn,S/2005 S7,S/2005 S7,65167,irregular,minor,2005,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,18502500,0.565,132.7,181.1,34.6,269.8,939.7451,,SAT455,1
+6,Saturn,S/2007 S6,S/2007 S6,65107,irregular,minor,2007,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,18545000,0.168,19.2,347.8,166.5,324.1,942.9785,,SAT457,1
+6,Saturn,S/2019 S35,S/2019 S35,65192,irregular,minor,2019,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,18557800,0.577,181.1,259.0,157.3,63.3,943.9993,,SAT455,1
+6,Saturn,S/2006 S25,S/2006 S25,65172,irregular,minor,2006,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,18572400,0.303,130.1,348.5,158.8,277.4,945.0681,,SAT455,1
+6,Saturn,S/2023 S22,S/2023 S22,65257,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,18577500,0.182,266.5,4.2,47.5,121.8,945.3701,,SAT455,1
+6,Saturn,Mundilfari,S/2000 S9,625,irregular,minor,2000,B. Gladman et al.,ecliptic,2451545.00,270,66.5607,18588200,0.211,305.4,299.0,167.1,79.2,946.2903,,SAT456,1
+6,Saturn,S/2006 S26,S/2006 S26,65173,irregular,minor,2006,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,18619300,0.248,2.5,201.0,171.9,147.8,948.6722,,SAT455,1
+6,Saturn,S/2019 S33,S/2019 S33,65190,irregular,minor,2019,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,18696100,0.289,46.9,245.6,170.4,186.4,954.5340,,SAT455,1
+6,Saturn,S/2006 S1,S/2006 S1,65089,irregular,minor,2006,S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,18746300,0.105,159.7,86.3,156.1,333.6,958.3236,,SAT457,1
+6,Saturn,S/2023 S23,S/2023 S23,65258,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,18783700,0.350,91.2,81.8,164.8,187.0,961.2236,,SAT455,1
+6,Saturn,S/2020 S21,S/2020 S21,65212,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,18862100,0.307,188.0,95.5,169.9,328.3,967.2604,,SAT455,1
+6,Saturn,S/2020 S46,S/2020 S46,65287,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,18892100,0.207,331.2,16.0,167.3,323.4,969.5965,,SAT459,1
+6,Saturn,S/2004 S43,S/2004 S43,65111,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,18935700,0.432,234.0,14.5,171.1,191.9,972.8528,,SAT457,1
+6,Saturn,S/2006 S10,S/2006 S10,65109,irregular,minor,2006,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,18979900,0.151,79.7,173.5,161.6,350.8,976.3438,,SAT457,1
+6,Saturn,S/2019 S5,S/2019 S5,65110,irregular,minor,2019,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,19090100,0.216,321.5,59.4,158.8,271.1,984.8722,,SAT457,1
+6,Saturn,S/2023 S25,S/2023 S25,65260,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,19136600,0.281,293.8,186.2,166.4,216.6,988.5278,,SAT455,1
+6,Saturn,S/2004 S59,S/2004 S59,65163,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,19170700,0.262,222.1,282.6,167.3,125.2,991.1819,,SAT455,1
+6,Saturn,S/2006 S27,S/2006 S27,65174,irregular,minor,2006,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,19205700,0.140,91.6,6.1,170.5,3.7,993.7889,,SAT455,1
+6,Saturn,Gridr,S/2004 S20,654,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,19250600,0.187,271.4,197.0,163.9,330.8,997.3319,,SAT456,1
+6,Saturn,Bergelmir,S/2004 S15,638,irregular,minor,2004,S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,19268100,0.145,133.9,255.7,158.8,207.9,998.6187,,SAT456,1
+6,Saturn,Jarnsaxa,S/2006 S6,650,irregular,minor,2006,S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,19273500,0.218,229.2,175.5,163.0,9.2,999.1271,,SAT456,1
+6,Saturn,Narvi,S/2003 S1,631,irregular,minor,2003,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,19285000,0.441,177.9,111.5,142.2,179.0,999.9417,,SAT456,1
+6,Saturn,S/2023 S44,S/2023 S44,65279,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,19292400,0.434,166.3,232.9,167.4,179.9,1000.4722,,SAT455,1
+6,Saturn,Suttungr,S/2000 S12,623,irregular,minor,2000,B. Gladman et al.,ecliptic,2451545.00,270,66.5607,19391900,0.116,65.0,171.0,175.7,253.2,1008.2451,,SAT456,1
+6,Saturn,S/2020 S22,S/2020 S22,65213,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,19443000,0.059,38.4,128.8,161.3,271.4,1012.2410,,SAT455,1
+6,Saturn,S/2004 S44,S/2004 S44,65112,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,19515400,0.129,176.4,292.8,167.7,39.5,1017.9146,,SAT457,1
+6,Saturn,S/2004 S60,S/2004 S60,65164,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,19517000,0.280,264.3,357.6,173.8,321.7,1018.1285,,SAT455,1
+6,Saturn,S/2006 S12,S/2006 S12,65115,irregular,minor,2006,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,19570300,0.542,78.1,249.6,38.6,155.1,1022.2868,,SAT457,1
+6,Saturn,S/2007 S3,S/2007 S3,65092,irregular,minor,2007,S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,19614400,0.150,323.1,304.5,173.8,99.3,1025.6986,,SAT457,1
+6,Saturn,S/2004 S45,S/2004 S45,65113,irregular,minor,2004,D.C. Jewitt et al.,ecliptic,2451545.00,270,66.5607,19693700,0.551,350.6,75.7,154.0,306.0,1031.8604,,SAT457,1
+6,Saturn,Hati,S/2004 S14,643,irregular,minor,2004,S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,19695000,0.372,10.4,270.6,165.4,316.3,1032.0236,,SAT456,1
+6,Saturn,S/2004 S17,S/2004 S17,65088,irregular,minor,2005,D. Jewitt et al.,ecliptic,2451545.00,270,66.5607,19699000,0.162,184.5,227.6,167.9,12.5,1032.3694,,SAT457,1
+6,Saturn,S/2006 S11,S/2006 S11,65114,irregular,minor,2006,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,19711900,0.143,159.9,353.1,174.1,254.4,1033.3521,,SAT457,1
+6,Saturn,S/2004 S12,S/2004 S12,65086,irregular,minor,2005,D. Jewitt et al.,ecliptic,2451545.00,270,66.5607,19801000,0.337,88.1,10.9,164.7,306.0,1040.3896,,SAT457,1
+6,Saturn,S/2020 S23,S/2020 S23,65214,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,19801500,0.089,61.5,65.1,165.0,153.6,1040.3757,,SAT455,1
+6,Saturn,S/2023 S27,S/2023 S27,65262,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,19820100,0.652,117.0,91.2,151.1,306.6,1041.8521,,SAT455,1
+6,Saturn,Eggther,S/2004 S27,659,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,19844600,0.157,130.1,111.7,165.0,84.5,1043.8035,,SAT456,1
+6,Saturn,S/2023 S28,S/2023 S28,65263,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,19881000,0.575,2.3,189.6,168.7,59.6,1046.5556,,SAT455,1
+6,Saturn,S/2023 S37,S/2023 S37,65272,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,19889800,0.215,241.2,244.7,172.3,63.4,1047.3903,,SAT455,1
+6,Saturn,S/2023 S26,S/2023 S26,65261,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,19894300,0.306,108.2,132.2,163.9,147.4,1047.7618,,SAT455,1
+6,Saturn,S/2019 S36,S/2019 S36,65193,irregular,minor,2019,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,19903200,0.161,278.1,145.8,166.9,353.4,1048.4188,,SAT455,1
+6,Saturn,S/2006 S13,S/2006 S13,65117,irregular,minor,2006,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,19953300,0.313,254.7,248.5,162.0,44.4,1052.3160,,SAT457,1
+6,Saturn,S/2019 S37,S/2019 S37,65194,irregular,minor,2019,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,19996900,0.404,355.3,135.8,149.9,273.4,1055.7771,,SAT455,1
+6,Saturn,S/2023 S48,S/2023 S48,65283,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,20029200,0.022,108.2,315.6,169.7,338.7,1058.3493,,SAT455,1
+6,Saturn,S/2023 S29,S/2023 S29,65264,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,20042400,0.141,47.0,162.8,172.2,227.4,1059.4208,,SAT455,1
+6,Saturn,S/2023 S59,S/2023 S59,65299,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,20064000,0.467,10.5,66.5,169.5,337.9,1061.0410,,SAT459,1
+6,Saturn,S/2007 S9,S/2007 S9,65153,irregular,minor,2007,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,20174600,0.360,125.3,240.3,159.3,269.4,1069.8069,,SAT457,1
+6,Saturn,S/2019 S7,S/2019 S7,65118,irregular,minor,2019,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,20185100,0.233,6.3,336.0,174.2,226.6,1070.8007,,SAT457,1
+6,Saturn,S/2019 S8,S/2019 S8,65119,irregular,minor,2019,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,20287400,0.311,144.6,31.8,172.8,168.6,1078.8604,,SAT457,1
+6,Saturn,Farbauti,S/2004 S9,640,irregular,minor,2004,S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,20290700,0.249,343.6,9.0,156.2,138.0,1079.1243,,SAT456,1
+6,Saturn,Thrymr,S/2000 S7,630,irregular,minor,2000,B. Gladman et al.,ecliptic,2451545.00,270,66.5607,20330500,0.467,92.2,216.2,175.0,247.3,1082.2292,,SAT456,1
+6,Saturn,Bestla,S/2004 S18,639,irregular,minor,2004,S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,20337800,0.486,85.6,33.1,138.3,283.0,1082.9444,,SAT456,1
+6,Saturn,S/2019 S9,S/2019 S9,65120,irregular,minor,2019,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,20359700,0.433,316.4,244.7,159.5,114.2,1084.6194,,SAT457,1
+6,Saturn,S/2023 S32,S/2023 S32,65267,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,20454400,0.037,90.3,30.0,169.8,195.2,1092.2417,,SAT455,1
+6,Saturn,S/2004 S46,S/2004 S46,65121,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,20513800,0.249,298.1,209.2,177.2,281.1,1096.9882,,SAT457,1
+6,Saturn,S/2023 S57,S/2023 S57,65296,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,20536100,0.245,183.5,318.0,168.0,86.3,1098.8285,,SAT459,1
+6,Saturn,Angrboda,S/2004 S22,655,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,20591500,0.216,104.2,263.0,177.7,279.1,1103.1986,,SAT456,1
+6,Saturn,S/2020 S24,S/2020 S24,65215,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,20618300,0.230,114.8,301.4,159.6,42.2,1105.4083,,SAT455,1
+6,Saturn,S/2019 S11,S/2019 S11,65124,irregular,minor,2019,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,20664200,0.513,28.2,190.5,144.6,327.6,1109.1097,,SAT457,1
+6,Saturn,Aegir,S/2004 S10,636,irregular,minor,2004,S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,20664400,0.255,244.7,23.5,166.1,181.9,1109.1278,,SAT456,1
+6,Saturn,S/2019 S10,S/2019 S10,65122,irregular,minor,2019,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,20700300,0.248,352.9,149.5,163.9,274.7,1111.9924,,SAT457,1
+6,Saturn,Beli,S/2004 S30,661,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,20703700,0.087,263.5,191.7,158.9,258.7,1112.2687,,SAT456,1
+6,Saturn,S/2023 S31,S/2023 S31,65266,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,20729200,0.182,240.9,308.7,163.0,261.1,1114.2889,,SAT455,1
+6,Saturn,S/2020 S25,S/2020 S25,65216,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,20763700,0.316,329.0,318.1,171.8,242.2,1117.0889,,SAT455,1
+6,Saturn,S/2023 S34,S/2023 S34,65269,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,20803900,0.570,275.5,293.6,168.4,303.0,1120.3833,,SAT455,1
+6,Saturn,S/2023 S39,S/2023 S39,65274,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,20824500,0.124,351.9,345.1,164.8,118.3,1121.9938,,SAT455,1
+6,Saturn,S/2019 S12,S/2019 S12,65126,irregular,minor,2019,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,20895000,0.476,240.2,221.1,167.1,324.7,1127.5993,,SAT457,1
+6,Saturn,Gerd,S/2004 S25,657,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,20947500,0.517,307.2,49.5,174.4,260.4,1131.9062,,SAT456,1
+6,Saturn,S/2019 S13,S/2019 S13,65128,irregular,minor,2019,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,20964500,0.318,219.8,138.5,177.3,302.5,1133.2653,,SAT457,1
+6,Saturn,S/2004 S61,S/2004 S61,65165,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,20986900,0.466,40.4,175.6,168.4,176.4,1135.0646,,SAT455,1
+6,Saturn,S/2006 S14,S/2006 S14,65125,irregular,minor,2006,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,21062300,0.060,136.1,264.7,166.7,274.4,1141.2708,,SAT457,1
+6,Saturn,S/2023 S40,S/2023 S40,65275,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,21065100,0.342,334.7,3.6,169.6,271.4,1141.4813,,SAT455,1
+6,Saturn,Gunnlod,S/2004 S32,662,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,21141800,0.251,24.7,311.4,160.4,293.3,1147.7354,,SAT456,1
+6,Saturn,S/2019 S15,S/2019 S15,65134,irregular,minor,2019,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,21191100,0.257,17.9,302.9,157.8,22.0,1151.6611,,SAT457,1
+6,Saturn,S/2020 S6,S/2020 S6,65127,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,21253300,0.480,27.9,271.2,166.9,7.0,1156.8111,,SAT457,1
+6,Saturn,S/2020 S26,S/2020 S26,65217,irregular,minor,2020,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,21264400,0.273,143.0,141.3,163.2,252.9,1157.7660,,SAT455,1
+6,Saturn,S/2023 S41,S/2023 S41,65276,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,21286400,0.279,323.0,29.1,172.1,7.2,1159.5160,,SAT455,1
+6,Saturn,S/2004 S7,S/2004 S7,65085,irregular,minor,2005,D. Jewitt et al.,ecliptic,2451545.00,270,66.5607,21327600,0.511,54.9,116.9,164.8,323.8,1162.9264,,SAT457,1
+6,Saturn,S/2006 S3,S/2006 S3,65090,irregular,minor,2006,S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,21353100,0.432,191.6,125.3,156.1,213.3,1165.0194,,SAT457,1
+6,Saturn,S/2005 S5,S/2005 S5,65135,irregular,minor,2005,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,21364900,0.588,284.6,9.9,169.5,84.7,1165.9562,,SAT457,1
+6,Saturn,S/2020 S47,S/2020 S47,65288,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,21397400,0.564,5.4,283.9,146.1,351.6,1168.5778,,SAT459,1
+6,Saturn,Skrymir,S/2004 S23,656,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,21447400,0.437,68.1,68.9,175.6,177.7,1172.7215,,SAT456,1
+6,Saturn,S/2023 S33,S/2023 S33,65268,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,21621900,0.665,258.6,49.1,155.8,209.3,1187.0667,,SAT455,1
+6,Saturn,S/2006 S16,S/2006 S16,65137,irregular,minor,2006,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,21721200,0.204,282.9,62.5,164.1,165.4,1195.1285,,SAT457,1
+6,Saturn,S/2023 S49,S/2023 S49,65284,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,21766500,0.026,110.7,82.5,171.7,193.8,1198.9896,,SAT455,1
+6,Saturn,S/2020 S30,S/2020 S30,65221,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,21790700,0.601,352.3,60.3,154.2,132.1,1201.0187,,SAT455,1
+6,Saturn,S/2006 S15,S/2006 S15,65136,irregular,minor,2006,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,21799600,0.117,224.8,313.6,161.1,12.2,1201.6924,,SAT457,1
+6,Saturn,S/2020 S27,S/2020 S27,65218,irregular,minor,2020,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,21802300,0.255,314.6,32.0,145.3,324.5,1202.0160,,SAT455,1
+6,Saturn,S/2023 S42,S/2023 S42,65277,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,21837000,0.059,33.2,315.9,166.7,355.1,1204.8146,,SAT455,1
+6,Saturn,S/2004 S28,S/2004 S28,65077,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,21865900,0.159,191.9,95.8,167.9,128.8,1207.1833,,SAT457,1
+6,Saturn,S/2020 S32,S/2020 S32,65223,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,21884100,0.502,198.2,88.9,169.1,351.6,1208.8486,,SAT455,1
+6,Saturn,S/2006 S28,S/2006 S28,65175,irregular,minor,2006,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,21955100,0.210,242.2,98.4,172.9,152.8,1214.5257,,SAT455,1
+6,Saturn,S/2020 S8,S/2020 S8,65140,irregular,minor,2020,S.S Sheppard et al.,ecliptic,2451545.00,270,66.5607,21967200,0.252,45.0,181.2,161.8,41.8,1215.6063,,SAT457,1
+6,Saturn,S/2020 S28,S/2020 S28,65219,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,21993700,0.474,226.7,2.2,160.1,60.9,1217.8104,,SAT455,1
+6,Saturn,Alvaldi,S/2004 S35,665,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,21993800,0.238,188.1,38.3,177.4,321.8,1217.8042,,SAT456,1
+6,Saturn,S/2019 S38,S/2019 S38,65195,irregular,minor,2019,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,21998400,0.399,303.7,138.3,163.0,216.6,1218.2743,,SAT455,1
+6,Saturn,Kari,S/2006 S2,645,irregular,minor,2006,S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,22032100,0.469,160.2,83.1,153.0,288.3,1220.9757,,SAT456,1
+6,Saturn,S/2004 S48,S/2004 S48,65139,irregular,minor,2004,D.C. Jewitt et al.,ecliptic,2451545.00,270,66.5607,22137400,0.374,286.6,195.0,161.9,194.7,1229.8632,,SAT457,1
+6,Saturn,S/2023 S36,S/2023 S36,65271,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,22230600,0.359,157.0,312.2,166.3,325.1,1237.6104,,SAT455,1
+6,Saturn,Geirrod,S/2004 S38,666,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,22259400,0.539,349.6,202.2,154.4,127.9,1240.0465,,SAT456,1
+6,Saturn,S/2023 S35,S/2023 S35,65270,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,22269700,0.151,165.5,92.9,168.5,340.9,1240.7618,,SAT455,1
+6,Saturn,S/2020 S29,S/2020 S29,65220,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,22301400,0.047,298.7,115.9,169.1,255.9,1243.4493,,SAT455,1
+6,Saturn,Fenrir,S/2004 S16,641,irregular,minor,2004,S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,22330800,0.137,114.5,38.6,164.5,234.6,1245.9215,,SAT456,1
+6,Saturn,S/2004 S50,S/2004 S50,65142,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,22345000,0.450,197.8,71.5,164.0,175.9,1247.1917,,SAT457,1
+6,Saturn,S/2006 S17,S/2006 S17,65138,irregular,minor,2006,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,22384200,0.425,149.4,206.6,168.7,274.1,1250.4639,,SAT457,1
+6,Saturn,S/2004 S49,S/2004 S49,65141,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,22399400,0.453,199.0,19.2,159.8,221.2,1251.6847,,SAT457,1
+6,Saturn,S/2020 S34,S/2020 S34,65225,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,22435600,0.154,162.8,116.4,160.6,7.7,1254.6069,,SAT455,1
+6,Saturn,S/2020 S31,S/2020 S31,65222,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,22457300,0.238,196.2,0.1,163.8,148.1,1256.5035,,SAT455,1
+6,Saturn,S/2023 S52,S/2023 S52,65291,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,22528000,0.124,88.7,267.3,146.2,42.8,1262.3438,,SAT459,1
+6,Saturn,S/2023 S43,S/2023 S43,65278,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,22563900,0.264,218.0,92.7,170.3,247.3,1265.5667,,SAT455,1
+6,Saturn,S/2019 S17,S/2019 S17,65145,irregular,minor,2019,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,22722700,0.546,317.0,40.5,155.5,125.3,1278.9618,,SAT457,1
+6,Saturn,Surtur,S/2006 S7,648,irregular,minor,2006,S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,22748000,0.448,314.4,9.9,168.4,255.3,1281.1396,,SAT456,1
+6,Saturn,S/2006 S18,S/2006 S18,65143,irregular,minor,2006,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,22760600,0.131,62.5,14.5,169.5,47.6,1282.0917,,SAT457,1
+6,Saturn,S/2020 S36,S/2020 S36,65227,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,22806200,0.336,139.7,216.1,168.8,26.9,1286.0292,,SAT455,1
+6,Saturn,Loge,S/2006 S5,646,irregular,minor,2006,S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,22919200,0.191,20.5,32.1,168.1,333.0,1295.5243,,SAT456,1
+6,Saturn,S/2020 S33,S/2020 S33,65224,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,22922500,0.555,4.3,165.2,162.8,161.7,1295.8500,,SAT455,1
+6,Saturn,Ymir,S/2000 S1,619,irregular,minor,2000,B. Gladman et al.,ecliptic,2451545.00,270,66.5607,22955600,0.338,45.3,167.5,172.3,204.5,1298.6819,,SAT456,1
+6,Saturn,S/2020 S35,S/2020 S35,65226,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,23030300,0.225,19.8,98.0,174.9,344.7,1304.9653,,SAT455,1
+6,Saturn,S/2019 S19,S/2019 S19,65147,irregular,minor,2019,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,23044400,0.458,305.8,335.8,151.8,248.3,1306.1604,,SAT457,1
+6,Saturn,S/2019 S18,S/2019 S18,65146,irregular,minor,2019,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,23139500,0.509,304.5,340.4,154.6,230.6,1314.2674,,SAT457,1
+6,Saturn,S/2004 S21,S/2004 S21,65079,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,23160900,0.394,174.9,198.7,153.2,112.3,1316.1167,,SAT457,1
+6,Saturn,S/2004 S39,S/2004 S39,65084,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,23192400,0.100,223.3,83.8,165.9,168.9,1318.7417,,SAT457,1
+6,Saturn,S/2019 S16,S/2019 S16,65144,irregular,minor,2019,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,23265200,0.250,280.6,351.8,162.0,206.7,1324.9458,,SAT457,1
+6,Saturn,S/2004 S53,S/2004 S53,65154,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,23279800,0.240,284.3,37.3,162.6,215.7,1326.1840,,SAT457,1
+6,Saturn,S/2004 S24,S/2004 S24,65070,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,23338200,0.071,338.4,122.1,37.4,354.0,1331.3222,,SAT457,1
+6,Saturn,S/2004 S36,S/2004 S36,65081,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,23390800,0.625,213.4,132.0,153.3,212.7,1335.8042,,SAT457,1
+6,Saturn,S/2023 S51,S/2023 S51,65290,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,23431500,0.191,303.4,310.9,163.3,213.5,1339.2104,,SAT459,1
+6,Saturn,S/2023 S45,S/2023 S45,65280,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,23438400,0.633,334.1,336.8,157.4,102.2,1339.8472,,SAT455,1
+6,Saturn,S/2020 S45,S/2020 S45,65286,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,23507700,0.199,195.7,190.2,172.8,183.1,1345.7917,,SAT459,1
+6,Saturn,Thiazzi,S/2004 S33,663,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,23577500,0.511,303.2,334.7,158.8,73.1,1351.8319,,SAT456,1
+6,Saturn,S/2020 S38,S/2020 S38,65229,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,23583900,0.513,246.3,99.4,159.7,284.0,1352.4347,,SAT455,1
+6,Saturn,S/2019 S20,S/2019 S20,65148,irregular,minor,2019,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,23677900,0.354,198.6,281.1,156.0,176.6,1360.4674,,SAT457,1
+6,Saturn,S/2020 S37,S/2020 S37,65228,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,23751800,0.344,211.7,182.3,174.8,25.1,1366.8215,,SAT455,1
+6,Saturn,S/2019 S39,S/2019 S39,65196,irregular,minor,2019,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,23784500,0.098,327.0,92.5,174.5,273.1,1369.6437,,SAT455,1
+6,Saturn,S/2020 S40,S/2020 S40,65231,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,23785900,0.412,99.4,64.0,167.3,250.5,1369.7562,,SAT455,1
+6,Saturn,S/2006 S19,S/2006 S19,65149,irregular,minor,2006,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,23800500,0.467,19.2,195.9,175.5,281.1,1371.0201,,SAT457,1
+6,Saturn,S/2019 S40,S/2019 S40,65197,irregular,minor,2019,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,24087800,0.088,242.4,347.6,161.8,44.4,1395.8771,,SAT455,1
+6,Saturn,S/2019 S42,S/2019 S42,65199,irregular,minor,2019,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,24111600,0.121,84.5,351.4,163.2,318.2,1397.9750,,SAT455,1
+6,Saturn,S/2004 S34,S/2004 S34,664,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,24145800,0.279,354.5,160.0,168.3,292.6,1400.9299,,SAT456,1
+6,Saturn,S/2020 S39,S/2020 S39,65230,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,24262400,0.305,28.9,165.2,160.1,318.8,1411.1451,,SAT455,1
+6,Saturn,S/2019 S41,S/2019 S41,65198,irregular,minor,2019,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,24493600,0.257,40.0,320.7,157.1,11.4,1431.2979,,SAT455,1
+6,Saturn,S/2023 S46,S/2023 S46,65281,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,24708900,0.336,100.4,230.0,143.2,306.8,1450.2715,,SAT455,1
+6,Saturn,Fornjot,S/2004 S8,642,irregular,minor,2004,S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,24936800,0.213,321.9,53.5,170.0,269.3,1470.3618,,SAT456,1
+6,Saturn,S/2023 S47,S/2023 S47,65282,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,25102300,0.101,257.3,97.5,162.5,208.4,1485.0417,,SAT455,1
+6,Saturn,S/2004 S51,S/2004 S51,65150,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,25207100,0.201,73.4,85.1,171.2,293.7,1494.4076,,SAT457,1
+6,Saturn,S/2006 S29,S/2006 S29,65176,irregular,minor,2006,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,25212100,0.239,301.4,101.5,156.2,82.4,1494.7833,,SAT455,1
+6,Saturn,S/2020 S10,S/2020 S10,65155,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,25315300,0.296,213.5,158.8,165.6,243.6,1503.9681,,SAT457,1
+6,Saturn,S/2020 S42,S/2020 S42,65233,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,25329400,0.506,59.1,278.4,157.5,15.4,1505.3118,,SAT455,1
+6,Saturn,S/2020 S9,S/2020 S9,65151,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,25408700,0.531,171.0,46.4,161.4,15.0,1512.3840,,SAT457,1
+6,Saturn,S/2023 S5,S/2023 S5,65240,irregular,minor,2023,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,25583500,0.599,94.9,334.2,168.8,235.0,1528.0368,,SAT455,1
+6,Saturn,S/2020 S41,S/2020 S41,65232,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,25876400,0.402,224.9,63.1,160.2,28.3,1554.3993,,SAT455,1
+6,Saturn,S/2004 S26,S/2004 S26,658,irregular,minor,2004,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,26097500,0.147,148.4,193.6,172.9,328.8,1574.2535,,SAT456,1
+6,Saturn,S/2019 S21,S/2019 S21,65156,irregular,minor,2019,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,26439500,0.155,16.7,346.4,171.9,342.8,1605.2799,,SAT457,1
+6,Saturn,S/2004 S52,S/2004 S52,65152,irregular,minor,2004,D.C. Jewitt et al.,ecliptic,2451545.00,270,66.5607,26446400,0.291,292.6,333.0,165.4,204.7,1605.8868,,SAT457,1
+6,Saturn,S/2020 S43,S/2020 S43,65234,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,26657400,0.203,257.0,252.6,164.6,68.7,1625.2931,,SAT455,1
+6,Saturn,S/2019 S43,S/2019 S43,65200,irregular,minor,2019,S.S. Sheppard et al.,ecliptic,2451545.00,270,66.5607,26664100,0.277,108.2,306.2,165.3,116.0,1625.9000,,SAT455,1
+6,Saturn,S/2019 S44,S/2019 S44,65201,irregular,minor,2019,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,26796900,0.512,332.7,330.6,172.6,223.0,1638.1104,,SAT455,1
+6,Saturn,S/2020 S44,S/2020 S44,65235,irregular,minor,2020,E.J. Ashton et al.,ecliptic,2451545.00,270,66.5607,27259400,0.199,283.8,318.0,168.5,28.0,1680.6410,,SAT455,1
+6,Saturn,S/2009 S1,S/2009 S1,,unknown,minor,2009,Cassini Imaging Science Team,,,,,,,,,,,,,,0
+7,Uranus,Cordelia,S/1986 U7,706,regular,minor,1986,Voyager Science Team,laplace,2460676.50,77.3,15.2,49755,0.000,0.0,287.4,0.2,1.1,0.3347,,URA184,1
+7,Uranus,Ophelia,S/1986 U8,707,regular,minor,1986,Voyager Science Team,laplace,2460676.50,77.3,15.2,53765,0.011,19.3,213.4,0.2,151.6,0.3764,,URA184,1
+7,Uranus,S/2025 U1,S/2025 U1,75052,regular,minor,2025,M. El Moutamid et al.,laplace,2460676.50,77.3,15.2,57844,0.039,313.9,275.6,4.0,70.8,0.4201,,URA184,1
+7,Uranus,Bianca,S/1986 U9,708,regular,minor,1986,Voyager Science Team,laplace,2460676.50,77.3,15.2,59170,0.006,328.0,109.1,2.3,272.5,0.4347,,URA184,1
+7,Uranus,Cressida,S/1986 U3,709,regular,minor,1986,Voyager Science Team,laplace,2460676.50,77.3,15.2,61770,0.004,87.9,0.5,1.8,308.2,0.4639,,URA184,1
+7,Uranus,Desdemona,S/1986 U6,710,regular,minor,1986,Voyager Science Team,laplace,2460676.50,77.3,15.2,62663,0.007,137.0,230.0,3.1,283.9,0.4736,,URA184,1
+7,Uranus,Juliet,S/1986 U2,711,regular,minor,1986,Voyager Science Team,laplace,2460676.50,77.3,15.2,64362,0.006,274.9,319.8,3.0,141.0,0.4931,,URA184,1
+7,Uranus,Portia,S/1986 U1,712,regular,minor,1986,Voyager Science Team,laplace,2460676.50,77.3,15.2,66101,0.004,31.6,310.1,2.7,146.7,0.5132,,URA184,1
+7,Uranus,Rosalind,S/1986 U4,713,regular,minor,1986,Voyager Science Team,laplace,2460676.50,77.3,15.2,69930,0.003,231.8,287.7,1.7,330.0,0.5583,,URA184,1
+7,Uranus,Cupid,S/2003 U2,727,regular,minor,2003,M.R. Showalter et al.,laplace,2460676.50,77.3,15.2,74396,0.007,168.0,3.3,2.0,31.1,0.6125,,URA184,1
+7,Uranus,Belinda,S/1986 U5,714,regular,minor,1986,Voyager Science Team,laplace,2460676.50,77.3,15.2,75258,0.002,58.6,226.4,1.4,96.2,0.6236,,URA184,1
+7,Uranus,Perdita,S/1986 U10,725,regular,minor,1986,E. Karkoschka,laplace,2460676.50,77.3,15.2,76418,0.005,296.9,168.0,1.6,270.4,0.6382,,URA184,1
+7,Uranus,Puck,S/1985 U1,715,regular,minor,1985,Voyager Science Team,laplace,2460676.50,77.3,15.2,86007,0.009,337.0,264.1,1.1,111.2,0.7618,,URA184,1
+7,Uranus,Mab,S/2003 U1,726,regular,minor,2003,M.R. Showalter et al.,laplace,2460676.50,77.3,15.2,97737,0.006,318.6,250.8,1.8,307.8,0.9229,,URA184,1
+7,Uranus,Miranda,,705,regular,major,1948,G. Kuiper,equatorial,2451545.00,77.311,15.175,129846,0.001,154.8,73.0,4.4,100.9,1.413479,235.8,URA182,1
+7,Uranus,Ariel,,701,regular,major,1851,W. Lassell,equatorial,2451545.00,77.311,15.175,190929,0.001,9.6,193.5,0.0,0.0,2.520379,578.9,URA182,1
+7,Uranus,Umbriel,,702,regular,major,1851,W. Lassell,equatorial,2451545.00,77.311,15.175,265986,0.004,183.4,253.0,0.1,174.8,4.144177,584.7,URA182,1
+7,Uranus,Titania,,703,regular,major,1787,W. Herschel,equatorial,2451545.00,77.311,15.175,436298,0.002,184.0,68.1,0.1,29.5,8.705869,788.9,URA182,1
+7,Uranus,Oberon,,704,regular,major,1787,W. Herschel,equatorial,2451545.00,77.311,15.175,583511,0.002,132.2,143.6,0.1,76.8,13.463237,761.4,URA182,1
+7,Uranus,Francisco,S/2001 U3,722,irregular,minor,2001,J.J. Kavelaars et al.,ecliptic,2458849.50,270,66.5607,4275700,0.144,137.6,288.4,146.8,101.9,267,,URA117,1
+7,Uranus,Caliban,S/1997 U1,716,irregular,minor,1997,B.J. Gladman et al.,ecliptic,2458849.50,270,66.5607,7167000,0.200,349.7,241.2,141.4,174.9,580,,URA117,1
+7,Uranus,Stephano,S/1999 U2,720,irregular,minor,1999,B. Gladman et al.,ecliptic,2458849.50,270,66.5607,7951400,0.235,17.1,164.4,143.6,193.3,677,,URA117,1
+7,Uranus,S/2023 U1,S/2023 U1,75051,irregular,minor,2023,S.S. Sheppard,ecliptic,2458849.50,270,66.5607,7976600,0.250,158.7,101.8,143.9,260.2,681,,URA117,1
+7,Uranus,Trinculo,S/2001 U1,721,irregular,minor,2001,M. Holman et al.,ecliptic,2458849.50,270,66.5607,8502600,0.220,162.2,55.6,167.1,196.5,749,,URA117,1
+7,Uranus,Sycorax,S/1997 U2,717,irregular,minor,1997,P.D. Nicholson et al.,ecliptic,2458849.50,270,66.5607,12193200,0.520,25.4,332.1,157.0,267.1,1286,,URA117,1
+7,Uranus,Margaret,S/2003 U3,723,irregular,minor,2003,S.S. Sheppard et al.,ecliptic,2458849.50,270,66.5607,14425000,0.642,90.7,115.9,60.5,0.9,1655,,URA117,1
+7,Uranus,Prospero,S/1999 U3,718,irregular,minor,1999,M. Holman et al.,ecliptic,2458849.50,270,66.5607,16221000,0.441,180.4,197.6,149.4,324.5,1974,,URA117,1
+7,Uranus,Setebos,S/1999 U1,719,irregular,minor,1999,J.J. Kavelaars et al.,ecliptic,2458849.50,270,66.5607,17519800,0.579,356.1,148.0,153.9,244.7,2215,,URA117,1
+7,Uranus,Ferdinand,S/2001 U2,724,irregular,minor,2001,D. Milisavljevic et al.,ecliptic,2458849.50,270,66.5607,20421400,0.395,166.9,172.3,169.2,223.9,2788,,URA117,1
+8,Neptune,Naiad,S/1989 N6,803,regular,minor,1989,Voyager Science Team,equatorial,2451545.00,299.36,43.46,48300,0.001,144.5,6.1,4.7,38.7,0.2951,29.00,NEP098,1
+8,Neptune,Thalassa,S/1989 N5,804,regular,minor,1989,Voyager Science Team,equatorial,2451545.00,299.36,43.46,50100,0.001,223.6,3.0,0.2,124.7,0.3118,40.00,NEP098,1
+8,Neptune,Despina,S/1989 N3,805,regular,minor,1989,Voyager Science Team,equatorial,2451545.00,299.36,43.46,52600,0.001,182.1,354.1,0.0,0.0,0.3347,74.00,NEP098,1
+8,Neptune,Galatea,S/1989 N4,806,regular,minor,1989,Voyager Science Team,equatorial,2451545.00,299.36,43.46,62000,0.001,113.9,12.0,0.0,0.0,0.4292,79.00,NEP098,1
+8,Neptune,Larissa,S/1989 N2,807,regular,minor,1989,Voyager Science Team,equatorial,2451545.00,299.36,43.46,73600,0.001,222.0,215.1,0.2,317.4,0.5549,96.00,NEP098,1
+8,Neptune,Hippocamp,S/2004 N1,814,regular,minor,2013,M.R. Showalter et al.,equatorial,2451545.00,299.36,43.46,105300,0.001,323.3,322.3,0.3,4.0,0.9507,,NEP098,1
+8,Neptune,Proteus,S/1989 N1,808,regular,minor,1989,Voyager Science Team,equatorial,2451545.00,299.36,43.46,117700,0.001,357.2,297.4,0.6,355.5,1.1229,208.00,NEP098,1
+8,Neptune,Triton,,801,captured,major,1846,W. Lassell,equatorial,2451545.00,299.36,43.46,354800,0.000,0.0,63.0,157.3,177.7,5.8792,1352.60,NEP098,1
+8,Neptune,Nereid,,802,irregular,minor,1949,G.P. Kuiper,ecliptic,2458849.50,270,66.5607,5513900,0.751,296.8,318.5,5.1,319.5,360.133039,170.00,NEP105,1
+8,Neptune,Halimede,S/2002 N1,809,irregular,minor,2002,M. Holman et al.,ecliptic,2458849.50,270,66.5607,16590500,0.521,157.9,135.8,119.6,198.5,1879,,NEP104,1
+8,Neptune,Sao,S/2002 N2,811,irregular,minor,2002,T. Grav et al.,ecliptic,2458849.50,270,66.5607,22239900,0.296,93.5,178.5,50.2,41.8,2919,,NEP104,1
+8,Neptune,S/2002 N5,S/2002 N5,85051,irregular,minor,2002,M. Holman et al.,ecliptic,2458849.50,270,66.5607,23414700,0.433,59.1,303.2,46.3,258.3,3151,,NEP104,1
+8,Neptune,Laomedeia,S/2002 N3,812,irregular,minor,2002,J. Kavelaars et al.,ecliptic,2458849.50,270,66.5607,23499900,0.419,146.2,248.1,36.9,57.6,3168,,NEP104,1
+8,Neptune,Psamathe,S/2003 N1,810,irregular,minor,2003,S.S. Sheppard et al.,ecliptic,2458849.50,270,66.5607,47646600,0.413,148.2,183.2,127.8,302.9,9149,,NEP104,1
+8,Neptune,Neso,S/2002 N4,813,irregular,minor,2002,M. Holman et al.,ecliptic,2458849.50,270,66.5607,49897800,0.455,89.8,13.8,128.4,55.4,9805,,NEP104,1
+8,Neptune,S/2021 N1,S/2021 N1,85052,irregular,minor,2021,S.S. Sheppard et al.,ecliptic,2458849.50,270,66.5607,50700200,0.503,90.4,237.1,135.2,258.9,10043,,NEP104,1
