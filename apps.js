@@ -68,6 +68,7 @@ const APPS = [
     screenshots: "sunlighthours",
     screenshotCount: 1,
     featuredShot: "ipad_01",
+    needsInternet: true,
     category: "Educational",
     description: "View daylight hours at any latitude on any given day. Learn about Earh orbit around the Sun. Learn about Moon orbit around Earth. Explore information about planets in our solar system.",
     features: [
