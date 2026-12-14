@@ -204,7 +204,6 @@ footer{
 }
 
 /* ---- TerraSol sky: daylight in Light mode, starry night in Dark mode (CSS only, no images) ---- */
-body{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter',system-ui,sans-serif}
 body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
 background:
 radial-gradient(ellipse 170px 44px at 14% 16%,rgba(255,255,255,.95),transparent 72%),
@@ -244,3 +243,9 @@ background-size:auto,auto,auto,220px 220px,220px 220px,220px 220px,260px 260px,2
 .hero::after{content:"";position:absolute;right:210px;top:210px;width:58px;height:58px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#59adff,#0a3fa8 55%,#020a2a);box-shadow:0 0 18px rgba(10,132,255,.35)}
 @media(max-width:900px){.hero::before,.hero::after{opacity:.35}.hero::after{right:140px}}
 }
+
+/* ---- keep nav and logo identical on every page ---- */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+nav,.logo,.logo span,.nav-links,.nav-links a{font-family:'Inter',sans-serif}
+.logo span{font-size:22px;letter-spacing:-0.03em}
+.nav-links a{font-size:16px}
