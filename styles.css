@@ -196,7 +196,7 @@ footer{
 
 /* ---- dark mode (follows the device setting) ---- */
 :root{--surface:#ffffff;--nav-bg:rgba(255,255,255,.85);--nav-bg-solid:rgba(255,255,255,.98);--body:#2f4658;--tint:#e8f2f1}
-@media(prefers-color-scheme:dark){
+@media all{
 :root:root{color-scheme:dark;--bg:#000000;--surface:#111214;--text:#e6edf3;--muted:#9b9ba1;--border:#26282c;--blue:#ffc21a;--purple:#ff9500;--nav-bg:rgba(0,0,0,.8);--nav-bg-solid:rgba(0,0,0,.98);--body:#d1d1d6;--tint:#1a1b1e}
 .info-box{background:#0d1626!important;border-color:#1f3a66!important}
 .security-box{background:#0b1a13!important;border-color:#1d4a35!important}
@@ -224,7 +224,7 @@ linear-gradient(180deg,#8cc8ff 0%,#c4e4ff 38%,#eef7ff 100%)}
 .hero::before{content:"";position:absolute;right:-70px;top:30px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff6b8,#ffc21a 60%,#ff9500);box-shadow:0 0 120px 40px rgba(255,200,40,.45);opacity:.85}
 @media(max-width:900px){.hero::before{opacity:.35}}
 
-@media(prefers-color-scheme:dark){
+@media all{
 body::before{background:
 radial-gradient(1.5px 1.5px at 12% 18%,#fff,transparent),
 radial-gradient(1.5px 1.5px at 78% 62%,#ffd9a8,transparent),
